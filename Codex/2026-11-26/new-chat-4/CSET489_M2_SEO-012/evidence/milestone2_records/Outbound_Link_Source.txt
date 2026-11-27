@@ -1,0 +1,6 @@
+Transcribed live DOM markup observed 27 November 2026; not a screenshot or newly downloaded HTML source.
+
+<a href="https://docs.github.com/en/get-started/using-git/about-git" target="_blank" rel="noopener">Git version control documentation</a>
+<a href="https://seonalabs.com" target="_blank" rel="noopener">SEO learning resources</a>
+
+Both destinations opened successfully in the recorded session. No nofollow, sponsored or ugc tokens.

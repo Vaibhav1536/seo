@@ -1,0 +1,21 @@
+{
+  "pdf_pages": 12,
+  "main_pages": 11,
+  "appendix_starts": 12,
+  "searchable_characters": 15522,
+  "export_method": "Local ReportLab rendering of the completed DOCX content; direct Word export blocked by E_ACCESSDENIED; not a Word pagination proof",
+  "headings_present": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5.",
+    "6.",
+    "7.",
+    "8.",
+    "9.",
+    "10.",
+    "11."
+  ],
+  "warning": "Current M2 screenshots unavailable; DOCX native layout not verified. Review copy only."
+}

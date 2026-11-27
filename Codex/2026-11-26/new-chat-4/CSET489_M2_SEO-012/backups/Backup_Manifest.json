@@ -1,0 +1,37 @@
+{
+  "refreshed_completion_UTC": "2026-11-27 02:42:17",
+  "refreshed_completion_IST": "2026-11-27 08:12:17",
+  "files": [
+    {
+      "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-db.gz",
+      "bytes": 181676,
+      "sha256": "290abf7e40582f539b64232440e366adbe7c4a6ddee47a61621d9e8fb9ee6d1a"
+    },
+    {
+      "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-others.zip",
+      "bytes": 2551,
+      "sha256": "bc9b40c607e0230b303d6c41afb87c4c45242c09682c7024571e499b580bb82d"
+    },
+    {
+      "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-plugins.zip",
+      "bytes": 12954489,
+      "sha256": "6baa5c378a18206cbfecdc0f2bfba0e429094785c38413b5302876d3452abbc9"
+    },
+    {
+      "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-themes.zip",
+      "bytes": 13381989,
+      "sha256": "96b95ee0059cf0e5ba8b0733edb94f66e8cb4d602a86090f693fe8bd077c749f"
+    },
+    {
+      "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-uploads.zip",
+      "bytes": 1522,
+      "sha256": "3aef9586f906118f908ea21fa8691d45f5089a382dee3ad04a050c3bda4f79d9"
+    }
+  ],
+  "total_bytes": 26522227,
+  "decimal_MB": 26.522,
+  "folder": "https://drive.google.com/drive/folders/1Ucnqu9UZeqhQ4bIVwHkLZfKVqgzWAj5h",
+  "public_sharing": "Anyone with the link; Viewer; permission metadata reconfirmed 27 November",
+  "incognito": "Earlier complete 02:13 set (five files) visible while signed out; refreshed 02:42 set has not had a new incognito check",
+  "refreshed_upload_status": "All five upload responses succeeded. Drive folder readback confirms all five refreshed filenames and matching byte sizes, alongside the five earlier files."
+}

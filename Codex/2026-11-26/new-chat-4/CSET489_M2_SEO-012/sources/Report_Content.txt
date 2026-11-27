@@ -1,0 +1,259 @@
+CSET489 Mini-Project – Milestone II Report
+
+Cover Page
+
+Bennett University – School of Computer Science Engineering and Technology (SCSET)
+
+Course: CSET489 – Search Engine Optimization
+
+Programme / Semester: B.Tech CSE, Semester VII, 2026–27
+
+Assessment: Mini-Project, Milestone II – SEO Implementation, Content, Backlinking, Analytics & Evaluation (20 marks)
+
+Course Facilitator: Dr. Saumitra Gangwar
+
+Field | Entry
+
+Team ID (confirmed by team) | SEO-012
+
+Team Name | VibeCoders
+
+Live Website URL and hosting | https://hackforge.site/ — existing Azure VM vm-hackforge-web
+
+Blog Article URL | https://hackforge.site/guides/how-to-prepare-for-a-hackathon/
+
+UpdraftPlus Backup Link (Google Drive, public) | https://drive.google.com/drive/folders/1Ucnqu9UZeqhQ4bIVwHkLZfKVqgzWAj5h
+
+Report prepared | 27-11-2026; review copy with stated limitations
+
+Team Members
+
+S. No. | Full Name | Enrolment No. | Role (Leader / Member)
+
+1 | Anshika Agrawal | E23CSEU1545 | Leader
+
+2 | Aman Rai | E23CSEU1543 | Member
+
+3 | Vaibhav Tiwari | E23CSEU1536 | Member
+
+4 | Abhay Patel | E23CSEU1526 | Member
+
+Team Contribution Statement
+
+Responsibilities below reproduce the team-provided role areas. Detailed Milestone II task leads remain for team confirmation. The 25% shares are editable placeholders, not verified contributions. Review copy: evidence and availability limitations remain.
+
+Task | Report Section | Led by (Enrolment No.) | Supported by (Enrolment No.)
+
+Technical, on-page SEO and schema | 1 | E23CSEU1526 (supplied on-page role) | Team review of task attribution
+
+Performance and security optimization | 2 | E23CSEU1536 (deployment role) | Confirm M2 execution attribution
+
+Website content creation | 3 | Not separately confirmed | E23CSEU1545: keyword research
+
+Outbound links in the blog article | 4 | Not separately confirmed | E23CSEU1526: SEO/testing role
+
+GSC and GA4 setup and reporting | 5–6 | Not separately confirmed | Confirm task lead
+
+SEO audit and corrective actions | 7–8 | Not separately confirmed | E23CSEU1543: competitor/SERP role
+
+Backup and report compilation | 9–10 | E23CSEU1526 (documentation role) | E23CSEU1536: deployment role
+
+Enrolment No. | Name | Share of Work (%)
+
+E23CSEU1545 | Anshika Agrawal | 25% PLACEHOLDER – edit
+
+E23CSEU1543 | Aman Rai | 25% PLACEHOLDER – edit
+
+E23CSEU1536 | Vaibhav Tiwari | 25% PLACEHOLDER – edit
+
+E23CSEU1526 | Abhay Patel | 25% PLACEHOLDER – edit
+
+1. Technical & On-Page SEO
+
+SEO plugin used: Rank Math SEO 1.0.283. Existing WordPress installation at hackforge.site; archived IP installation was not modified.
+
+Element | Done (Y/N) | How / Setting Used | Figure No.
+
+Unique title and meta description on every page | Y | All 13 live pages checked; unique values observed | Capture missing
+
+One H1 per page, logical H2/H3 structure | Y | One H1 on each page; guide uses H2/H3 sections | Capture missing
+
+SEO-friendly permalinks (/%postname%/) | Y | Readable slugs; existing page hierarchy preserved | Capture missing
+
+XML sitemap generated (give URL) | Y | https://hackforge.site/sitemap_index.xml; GSC Success | Capture missing
+
+Breadcrumbs enabled | Y | Rank Math shortcode; visible Home > Guides > preparation guide | Capture missing
+
+OpenGraph / social tags | Y | Homepage og:title, description, URL, type and site name observed | Capture missing
+
+Schema: Organization or WebSite | Y | Organization and WebSite in live JSON-LD graph | Capture missing
+
+Schema: Article (on blog post) | Y | BlogPosting on guide; Google Articles validation passed | Capture missing
+
+Internal links between pages | Y | Homepage 10, About 6, guide 6 body internal links (Rank Math record) | Capture missing
+
+Schema validation: https://hackforge.site/guides/how-to-prepare-for-a-hackathon/ Google Rich Results Test crawled successfully on 27-11-2026 at 07:31:39 IST. Article: 1 valid item; Breadcrumbs: 1 valid item; zero critical errors. One optional warning: missing image. Live graph also contains Organization, WebSite, WebPage and Person. Result: https://search.google.com/test/rich-results/result?id=YeV32Hi9A113_tXhCl4h9A. Screenshot file not recovered.
+
+2. Performance & Security
+
+Metric (mobile) | Before | After | Tool | Test Date
+
+PageSpeed Insights performance score | 100 | 96 | PSI mobile | 26-11 / 27-11-2026
+
+Largest Contentful Paint (LCP, s) | 1.7 | 2.7 | PSI mobile | Same runs
+
+Interaction to Next Paint (INP, ms) or Total Blocking Time (TBT, ms) | TBT 0 | TBT 100 | PSI mobile | Same runs
+
+Cumulative Layout Shift (CLS) | 0.001 | 0.001 | PSI mobile | Same runs
+
+GTmetrix grade | Not recorded | Letter grade not captured; desktop performance 95%, structure 99% | GTmetrix desktop only | 27-11-2026
+
+Total page size (MB) | Not captured | Not captured | GTmetrix detail unavailable | 27-11-2026
+
+Optimization Applied | Plugin / Method
+
+Caching | WP Super Cache 3.1.5; simple mode; logged-in visitors excluded; two fetched cached copies had matching timestamps.
+
+Image compression and WebP conversion | No content-image compression/conversion result verified. No broken images detected in the live-page audit; do not claim WebP completion.
+
+Cloudflare CDN and SSL mode | Existing Cloudflare/domain hosting retained; public HTTPS works. Exact Cloudflare SSL mode not inspected. Stored WordPress site/home URLs remain HTTP; correction pending to preserve current login.
+
+Other (minification, lazy loading, etc.) | No additional minification or lazy-loading change claimed. Final mobile test includes GA4; performance declined. Lighthouse SEO rose from 63 to 100 after indexing/SEO corrections.
+
+3. Keyword-Based Content
+
+Page | URL | Target Keyword | Word Count | Internal Links | Outbound Citations
+
+Homepage | https://hackforge.site/ | HackForge brand; supports M1 student hackathon topic | 161 rendered-main words | 10 | 0
+
+About Us | https://hackforge.site/about/ | HackForge brand; not a separate researched query | 184 editor / 186 rendered | 6 | 0
+
+Blog Article | https://hackforge.site/guides/how-to-prepare-for-a-hackathon/ | how to prepare for a hackathon | 1,452 body; 1,453 editor after shortcode | 6 | 2
+
+The guide addresses informational intent: a student wants a practical preparation sequence before a hackathon. Rules, team roles, development setup, a seven-day plan, testing and pitching answer that question directly. Its target “how to prepare for a hackathon” is in the original Milestone I research; the template does not prescribe a minimum article word count.
+
+4. Outbound Links in the Blog Article
+
+Item | Entry
+
+Blog article URL | https://hackforge.site/guides/how-to-prepare-for-a-hackathon/
+
+Link 1: seonalabs.com page linked | https://seonalabs.com/
+
+Link 1: anchor text | SEO learning resources (3 words)
+
+Link 2: authority page linked | https://docs.github.com/en/get-started/using-git/about-git
+
+Link 2: anchor text | Git version control documentation (4 words)
+
+rel attribute of both links (from the page source) | noopener only; target=_blank. No nofollow, sponsored or ugc. Both destinations opened. Source transcription saved; required source screenshot missing.
+
+5. Google Search Console & GA4 Setup
+
+Item | Status / Value | Figure No.
+
+GSC property type and verification method | URL prefix https://hackforge.site/; HTML verification tag through Rank Math | Capture missing
+
+Sitemap submitted (URL and status) | https://hackforge.site/sitemap_index.xml — Success; last read 26-11-2026; 0 discovered pages displayed at that read | Capture missing
+
+Pages indexed / not indexed | Processing data; no totals available. Not interpreted as zero. | Capture missing
+
+GA4 Measurement ID and installation | G-KJLQJXC1SY; GA Google Analytics plugin; GA4 tag in head verified in live source | Capture missing
+
+Real-time report showing an active user | 1 active user observed in realtime; implementation test visits, not organic traffic | Capture missing
+
+Custom event created (event name and trigger) | guide_view on window load of preparation guide; guide_name=hackathon_preparation; 3 events observed in realtime | Capture missing
+
+6. Performance Reporting & Ranking Analysis
+
+Date Range | Impressions | Clicks | CTR (%) | Average Position
+
+Exact endpoints unavailable; UI selected 3 months; checked 27-11-2026 | Unavailable | Unavailable | Unavailable | Unavailable
+
+Top queries (up to 5): no query rows published by Search Console at the recorded check; no ranking or keyword visibility claims are made.
+
+Query | Impressions | Clicks | Average Position | In Milestone I keyword list? (Y/N)
+
+No query data published | Unavailable | Unavailable | Unavailable | Cannot compare until queries appear
+
+Search Console is still processing the newly verified property, so no published performance totals or query rows can be interpreted. We cannot identify gaining keywords, calculate CTR, or judge whether any target is ranking. The preparation guide targets “how to prepare for a hackathon” from Milestone I, while the other content covers beginner questions, project ideas and teamwork. Removing noindex, supplying unique metadata and submitting the sitemap improve crawl readiness, but they are not evidence of search visibility. After processing completes, we should record exact dates and compare the returned queries with the original keyword list. Verification visits in GA4 must remain separate from organic search results.
+
+7. SEO Audit & Issue Identification
+
+Audit tools and date: Chrome live DOM review of all 13 published pages; WordPress Site Health; Google Rich Results Test; mobile PageSpeed Insights/Lighthouse; GTmetrix desktop report. Recorded 26–27 November 2026. No Screaming Frog, Ahrefs or SEMrush crawl is claimed.
+
+# | Issue | Category | Severity (High / Medium / Low) | Pages Affected | Example URL
+
+1 | Global noindex blocked search availability | Technical | High | 13 pages | https://hackforge.site/
+
+2 | Azure automatic shutdown at 7 PM IST | Availability | High | Entire site | https://hackforge.site/
+
+3 | Missing/automatic metadata on content skeleton | On-page | Medium | 13 pages | https://hackforge.site/about/
+
+4 | Article schema not persisted initially | Structured data | Medium | Preparation guide | https://hackforge.site/guides/how-to-prepare-for-a-hackathon/
+
+5 | No page cache detected | Performance | Medium | Site-wide | https://hackforge.site/
+
+6 | Final mobile regression after GA4/caching deployment | Performance/mobile | Medium | Homepage | https://hackforge.site/
+
+7 | WordPress site/home addresses stored as HTTP | Technical/security | Medium | Site-wide | https://hackforge.site/
+
+8 | No Article image | Structured data | Low | Preparation guide | https://hackforge.site/guides/how-to-prepare-for-a-hackathon/
+
+9 | Placeholder footer links observed in initial review | Link health | Low | Theme footer | https://hackforge.site/
+
+8. Corrective Actions & Impact
+
+Issue # (from Section 7) | Fix Applied | Before | After | Worked? (Y / Partly / N)
+
+1 | Cleared discourage-indexing setting | noindex; Google test unavailable | Live index, follow; Google crawled successfully | Y
+
+2 | No cost-affecting change made | 7 PM IST shutdown enabled | Unchanged; continuous availability unresolved | N
+
+3 | Wrote and saved unique snippets | Automatic/default metadata | 13 live pages checked with unique metadata | Y
+
+4 | Explicitly saved BlogPosting and assigned author | Only BreadcrumbList in output | Article + Breadcrumbs valid in Google test | Y
+
+5 | Enabled simple page cache | No cache detected | Cache test: two matching timestamps | Y
+
+6 | Measured final deployment including GA4 | 100; LCP1.7; TBT0; CLS0.001 | 96; LCP2.7; TBT100; CLS0.001 | N
+
+7 | Preserved authenticated session | HTTP stored URL values | Public HTTPS works; stored values unchanged | Partly
+
+8–9 | No unsupported fix claimed | Optional image / footer findings | Image warning remains; footer recheck pending | N
+
+Caching worked in its consistency test, but the final mobile performance score did not improve: it fell from 100 to 96 after the deployment also added GA4. The runs do not isolate caching from third-party script cost or test variability. The initial Article schema attempt also failed to persist; an explicit page save corrected the live output and the subsequent Google test passed.
+
+9. UpdraftPlus Backup
+
+Item | Entry
+
+Backup date | 27-11-2026 08:12:17 IST (02:42:17 UTC); earlier set 07:43:54 IST retained
+
+Contents included (database, plugins, themes, uploads, others) | All five refreshed archives preserved locally and verified in Drive by name and byte size; SHA-256 manifest supplied.
+
+Total size (MB) | 26,522,227 bytes = 26.522 MB (decimal)
+
+Google Drive link, shared as "Anyone with the link" | https://drive.google.com/drive/folders/1Ucnqu9UZeqhQ4bIVwHkLZfKVqgzWAj5h — public Viewer permission reconfirmed. Earlier set anonymously verified; refreshed set needs a new anonymous check.
+
+The earlier complete 02:13 UTC set was opened successfully in Chrome incognito while signed out; five archives were visible. Public Viewer permission was saved after explicit authorization and reconfirmed by permission metadata. All five refreshed 02:42 archives and their sizes are now confirmed in the same Drive folder. A new incognito check of the refreshed set remains pending. Keep both sets; no previous backups are deleted by this packaging step.
+
+10. Reflection
+
+Removing the indexing restriction had the clearest technical effect: the page changed from noindex to index, follow, and Google’s live test could crawl it successfully. Unique metadata and a focused preparation guide made the site easier to understand, although Search Console has not yet provided ranking evidence. We would establish the baseline, analytics and backup destination earlier, then preserve screenshots immediately after every test. Adding GA4 introduced more client-side work, and the final mobile score fell despite successful caching, so optimization must be measured rather than assumed. We also learned that a schema editor can display a configuration that has not reached the live page until the page itself is saved. Browser-control interruptions reinforced the value of durable logs and independently verifiable backup files.
+
+11. AI Use Disclosure & Declaration
+
+Tool or AI Assistant | What It Was Used For | Section(s)
+
+ChatGPT / Codex | Project review, AI-assisted original drafting, WordPress/GA4 implementation, tests, evidence transcription and report generation. Results are observed, not generated scores. | 1–11
+
+We disclose that ChatGPT/Codex assisted with project-file review, content drafting, WordPress configuration, testing, evidence transcription and report preparation. The report distinguishes observed results, unavailable data and editable contribution placeholders. It does not claim independently written AI-assisted content or fabricate analytics. Team members must review attribution, replace placeholder shares and confirm the remaining evidence before submission. All external sources used in the article are identified in Section 4.
+
+Appendix: Figure List
+
+Figure No. | Caption | Section
+
+Not assigned | No current Milestone II screenshot files recovered. Required captures listed in evidence/MISSING_EVIDENCE.md. | 1–9
+
+Historical files only | Original Milestone I screenshots retained separately; not reused as proof of current M2 results. | Appendix

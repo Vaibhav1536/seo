@@ -1,0 +1,54 @@
+<p class="lead">To prepare for a hackathon, understand the rules, choose one problem, form a balanced team and practise delivering a small working prototype. This guide gives college students a practical plan for the week before the event, the build period and the final demonstration.</p>
+<p>New to the format? Read <a href="/guides/what-is-a-hackathon/">what a hackathon involves</a> first. HackForge is a student learning resource, not an event organizer; always check the actual organizer’s instructions.</p>
+<h2>Start with the event rules</h2>
+<p>Before selecting an idea, read the official rules from beginning to end. Record eligibility, team size, themes, allowed tools, submission format, judging criteria and deadlines. Check the time zone attached to every deadline. Ask the organizer about anything unclear instead of relying on a teammate’s memory or an old social media post.</p>
+<p>Pay special attention to work created before the event. Some organizers allow reusable components while others require the implementation to begin during the competition. The same applies to AI assistants, external datasets and third-party APIs. Write down what you plan to reuse and disclose it according to the event rules.</p>
+<h3>Your first preparation checklist</h3>
+<ul><li>Save the official rules and submission URL.</li><li>Confirm eligibility and registration with the organizer.</li><li>Record team limits and permitted collaboration.</li><li>Check presentation length and required files.</li><li>Confirm rules for AI tools, prior work and licenses.</li><li>Note the final deadline with its time zone.</li></ul>
+<h2>Choose a problem you can demonstrate</h2>
+<p>A broad theme is not yet a buildable problem. “Improve education” is too large for a short sprint. “Help a student find the next available study room from a small sample schedule” is specific enough to test. Identify one user, one recurring difficulty and one observable outcome.</p>
+<p>Use this sentence: “For [user], our prototype helps with [task] by [approach]. We will demonstrate success when [observable result].” Avoid claiming that the prototype solves a real institutional problem unless you have evidence from the people involved. Sample data should be clearly labeled.</p>
+<p>Compare candidate ideas by feasibility, relevance to the theme, data availability and demo clarity. Prefer a complete user journey over several disconnected features. Browse our <a href="/project-ideas/">student project ideas</a> and <a href="/challenges/">practice problem statements</a> when you need a starting point.</p>
+<h2>Form a team with clear responsibilities</h2>
+<p>A useful team combines implementation, interface design, problem analysis and communication. These are responsibilities rather than fixed job titles. One person can cover more than one area, but each deliverable should have a named owner and a clear handover.</p>
+<p>Agree on a communication channel, repository, task board and meeting rhythm. Decide how to resolve a disagreement about scope. A short written definition of the minimum viable prototype prevents teammates from building different versions of the same idea. Our <a href="/guides/find-a-hackathon-team/">guide to finding teammates</a> includes a simple skills-matching exercise.</p>
+<h3>Define the smallest complete journey</h3>
+<p>For the study-room example, the journey might be: choose a time, see available rooms and open one room’s details. Authentication, recommendations, chat and booking payments can wait. List these later ideas separately so they do not distract from the central demonstration.</p>
+<h2>Prepare your development environment</h2>
+<p>Install and test the tools you already know before the event. Run a minimal project, confirm dependency versions and make sure each teammate can reproduce it. Keep setup instructions in the repository. Download permitted documentation or dependencies if network access might be unreliable.</p>
+<p>Use version control from the beginning. Git records project changes and supports collaboration through commits and branches; the official <a href="https://docs.github.com/en/get-started/using-git/about-git">Git version control documentation</a> explains these concepts. Practise creating a branch, committing a small change and resolving one harmless merge conflict before the event.</p>
+<p>Store API keys in environment variables rather than source files. Provide a sample environment file with variable names only. Never commit real passwords, tokens or personal data. If the prototype needs a paid service, set a budget limit and prepare an offline alternative that uses a clearly labeled sample response.</p>
+<h2>A practical seven-day preparation plan</h2>
+<h3>Days seven and six: understand the brief</h3>
+<p>Read the rules, compare a few problem areas and check whether required data is actually available. Write a one-paragraph problem statement. Identify assumptions that could make the idea fail, such as unavailable permissions or an API requiring payment details.</p>
+<h3>Days five and four: agree on scope</h3>
+<p>Choose a single user journey and sketch its screens. Assign responsibilities and decide which component interfaces must match. If you are allowed to practise beforehand, use a separate toy exercise rather than presenting prebuilt work as event-created work.</p>
+<h3>Days three and two: remove setup risks</h3>
+<p>Test the development environment on each laptop. Check chargers, required adapters and connectivity. Review the submission requirements and prepare an empty README structure. For an in-person event, check the organizer’s venue and accessibility guidance.</p>
+<h3>Day one: rest and confirm logistics</h3>
+<p>Recheck official announcements and team availability. Back up permitted preparation materials. Plan food, water, travel and rest. Avoid learning an entirely new framework at the last minute if it puts your main contribution at risk.</p>
+<h2>Manage the build period</h2>
+<p>Use a suggested time budget as a planning aid, then adjust it to the real event. Reserve the first portion for understanding the brief, the largest portion for implementing the core journey and the final portion for testing, documentation and the presentation. Do not allocate every minute to adding features.</p>
+<p>Integrate early. A plain interface connected to the real backend reveals more risk than a polished mockup that cannot exchange data. At each check-in, ask what now works from end to end, what blocks progress and which optional feature should be removed.</p>
+<p>Maintain a short decision log. Record why you changed the scope, which assumptions remain untested and which known limitations should appear in the demo. This makes the final explanation more credible and helps teammates answer questions consistently.</p>
+<h2>Test the prototype with realistic cases</h2>
+<p>Test a normal input, an empty input and an invalid input. Add one dependency failure, such as a slow API or unavailable network. A user should see a clear message rather than an unexplained blank screen. Check that the main journey works on the device used for the demonstration.</p>
+<p>For an AI prototype, separate model performance from interface behavior. Do not present a handful of successful examples as proof of accuracy. Use a small documented evaluation set where practical, explain how labels were obtained and show at least one failure case. Use sample or consented data rather than private records from classmates.</p>
+<p>For a public web prototype, check headings, readable contrast, keyboard access and descriptive link labels. If the project depends on being found through search, review the page title and description as well as the content. Exploring <a href="https://seonalabs.com">SEO learning resources</a> can form part of that search-focused preparation; evaluate any external advice against official search documentation before applying it.</p>
+<h2>Prepare a clear final pitch</h2>
+<p>Build the pitch around the problem, the user journey, the implementation and the limits. Explain the problem in one sentence, show the working flow and then describe the key technical choice. Finish with what you validated and what would need more work.</p>
+<p>Rehearse within the organizer’s time limit. Make sure the presenter can explain teammates’ contributions without overstating them. Keep screenshots or a short recording as a fallback if the rules allow it, and clearly distinguish a recording from the live demonstration.</p>
+<h3>A simple presentation sequence</h3>
+<ol><li>Who experiences the problem?</li><li>What does the prototype let that person do?</li><li>Show the main journey working.</li><li>Explain the architecture and one important tradeoff.</li><li>Report testing, limitations and next steps.</li></ol>
+<h2>Submit before the final minute</h2>
+<p>Open the submission form early. Check repository visibility, demo permissions and any required file format. Test links in a signed-out browser where public access is required. Include installation steps, dependencies, sample inputs and known limitations in the README.</p>
+<p>Confirm that the submitted commit is the version you demonstrated. Credit third-party libraries, datasets and permitted AI assistance. Save the submission confirmation. Afterward, remove exposed test credentials and check whether public services are still generating costs.</p>
+<h2>Common beginner questions</h2>
+<h3>Do I need to be an expert programmer?</h3>
+<p>Requirements vary by event. For a beginner-friendly event, knowing one useful part of the workflow and communicating reliably can be more practical than knowing many tools superficially. Check eligibility and choose a scope you can actually complete.</p>
+<h3>Can we use ChatGPT or other AI tools?</h3>
+<p>Only when the organizer’s rules allow them. Disclose assistance where required, review generated code and never upload private information simply to obtain a suggestion. Your team should be able to explain and test the submitted work.</p>
+<h3>What if our idea is not unique?</h3>
+<p>Explain the specific user need, your implementation and the evidence behind your choices. Do not claim novelty without research. A reliable, well-scoped demonstration can still communicate meaningful learning.</p>
+<h2>Your final readiness check</h2>
+<p>You are ready when the rules are understood, the team agrees on one achievable journey, the environment works and the submission requirements are clear. Keep the prototype small, integrate early and reserve time to test. Continue with the <a href="/project-ideas/ai/">AI project idea blueprints</a> or return to the <a href="/guides/">student guides hub</a> to choose your next preparation task.</p>

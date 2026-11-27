@@ -1,0 +1,147 @@
+{
+  "record_type": "Transcription of observed tool and browser results, not a fresh test or raw service export",
+  "team": {
+    "id": "SEO-012",
+    "name": "VibeCoders",
+    "leader": "Anshika Agrawal",
+    "contributions": "25% each; user-authorized editable placeholders, unverified"
+  },
+  "robots": {
+    "guide": "https://hackforge.site/guides/how-to-prepare-for-a-hackathon/",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "verified": "27 November 2026"
+  },
+  "schema": {
+    "types_in_source": [
+      "Organization",
+      "WebSite",
+      "WebPage",
+      "BreadcrumbList",
+      "Person",
+      "BlogPosting"
+    ],
+    "google_valid_items": {
+      "Article": 1,
+      "Breadcrumbs": 1
+    },
+    "critical_errors": 0,
+    "warning": "Missing field 'image' (optional)",
+    "crawl_time_IST": "2026-11-27 07:31:39",
+    "url": "https://search.google.com/test/rich-results/result?id=YeV32Hi9A113_tXhCl4h9A"
+  },
+  "pagespeed": {
+    "baseline": {
+      "time_IST": "2026-11-26 22:49:39",
+      "performance": 100,
+      "LCP_s": 1.7,
+      "TBT_ms": 0,
+      "CLS": 0.001,
+      "SEO": 63,
+      "url": "https://pagespeed.web.dev/analysis/https-hackforge-site/u8o0cezouq7peo0csdb84z?form_factor=mobile"
+    },
+    "final": {
+      "time_IST": "2026-11-27 08:00:46",
+      "performance": 96,
+      "LCP_s": 2.7,
+      "TBT_ms": 100,
+      "CLS": 0.001,
+      "SEO": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "url": "https://pagespeed.web.dev/analysis/https-hackforge-site/cgrd9l027jlnlxzc40u1z2?form_factor=mobile"
+    },
+    "settings": "Homepage; mobile; emulated Moto G Power; Lighthouse 13.6.0; Slow 4G; initial load",
+    "interpretation": "Performance did not improve. Final test includes GA4 and caching; causal effects were not isolated."
+  },
+  "gtmetrix": {
+    "url": "https://gtmetrix.com/reports/hackforge.site/M4gToNOW/",
+    "performance_percent": 95,
+    "structure_percent": 99,
+    "LCP_s": 1.1,
+    "TBT_ms": 0,
+    "CLS": 0,
+    "settings": "Seattle desktop Chrome 154; Lighthouse 12.6.1; unthrottled",
+    "grade": "not captured",
+    "page_size": "not captured",
+    "mobile_test": "not performed",
+    "before_after_pair": "not available"
+  },
+  "GA4": {
+    "measurement_id": "G-KJLQJXC1SY",
+    "account": "417568709",
+    "property": "565980498",
+    "stream": "16425534653",
+    "installation": "GA Google Analytics by Jeff Starr; GA4 in page head",
+    "event": "guide_view",
+    "trigger": "window load on preparation-guide path",
+    "parameter": {
+      "guide_name": "hackathon_preparation"
+    },
+    "realtime_observed": {
+      "active_users": 1,
+      "guide_view": 3,
+      "page_view": 3
+    },
+    "traffic_note": "Implementation verification visits; not organic traffic or ranking evidence"
+  },
+  "GSC": {
+    "property": "https://hackforge.site/",
+    "type": "URL prefix",
+    "verification": "HTML tag through Rank Math",
+    "sitemap": "https://hackforge.site/sitemap_index.xml",
+    "status": "Success",
+    "last_read": "26 November 2026",
+    "discovered_pages_displayed": 0,
+    "performance": "Processing data, please check again in a day or so",
+    "indexing_totals": "unavailable",
+    "queries": "unavailable",
+    "exact_date_endpoints": "unavailable; 3 months selected"
+  },
+  "backup": {
+    "refreshed_completion_UTC": "2026-11-27 02:42:17",
+    "refreshed_completion_IST": "2026-11-27 08:12:17",
+    "files": [
+      {
+        "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-db.gz",
+        "bytes": 181676,
+        "sha256": "290abf7e40582f539b64232440e366adbe7c4a6ddee47a61621d9e8fb9ee6d1a"
+      },
+      {
+        "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-others.zip",
+        "bytes": 2551,
+        "sha256": "bc9b40c607e0230b303d6c41afb87c4c45242c09682c7024571e499b580bb82d"
+      },
+      {
+        "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-plugins.zip",
+        "bytes": 12954489,
+        "sha256": "6baa5c378a18206cbfecdc0f2bfba0e429094785c38413b5302876d3452abbc9"
+      },
+      {
+        "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-themes.zip",
+        "bytes": 13381989,
+        "sha256": "96b95ee0059cf0e5ba8b0733edb94f66e8cb4d602a86090f693fe8bd077c749f"
+      },
+      {
+        "name": "backup_2026-11-27-0242_HackForge_15e69c6894bf-uploads.zip",
+        "bytes": 1522,
+        "sha256": "3aef9586f906118f908ea21fa8691d45f5089a382dee3ad04a050c3bda4f79d9"
+      }
+    ],
+    "total_bytes": 26522227,
+    "decimal_MB": 26.522,
+    "folder": "https://drive.google.com/drive/folders/1Ucnqu9UZeqhQ4bIVwHkLZfKVqgzWAj5h",
+    "public_sharing": "Anyone with the link; Viewer; permission metadata reconfirmed 27 November",
+    "incognito": "Earlier complete 02:13 set (five files) visible while signed out; refreshed 02:42 set has not had a new incognito check",
+    "refreshed_upload_status": "All five upload responses succeeded. Drive folder readback confirms all five refreshed filenames and matching byte sizes, alongside the five earlier files."
+  },
+  "limits": [
+    "No saved current M2 screenshots recovered from working files",
+    "Azure auto-shutdown still 7 PM IST; unchanged without approval",
+    "WordPress stored site/home URLs remain HTTP although public HTTPS works; change may invalidate authentication cookies",
+    "SSH pending: current document root/database configuration not inspected live",
+    "Optional Article image warning remains",
+    "GTmetrix mobile, grade and page-size evidence missing",
+    "GSC metrics and queries still processing",
+    "Contribution percentages are placeholders"
+  ]
+}

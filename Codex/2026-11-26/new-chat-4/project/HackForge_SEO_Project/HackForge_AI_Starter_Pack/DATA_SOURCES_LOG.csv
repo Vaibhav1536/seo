@@ -1,0 +1,2 @@
+date_checked,source_name,source_url,country_database,metric_or_claim,value,unit,method,source_file_or_export,evidence_path,data_status,notes
+[YYYY-MM-DD],[Source name],[Exact URL],India,[Metric or claim],[Observed value],[Unit],[How collected],[Export filename],[Evidence path],DATA REQUIRED,[Do not fill until actually checked]
